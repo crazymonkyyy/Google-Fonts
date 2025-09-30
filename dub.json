@@ -1,0 +1,9 @@
+{
+	"authors": [
+		"monkyyy"
+	],
+	"copyright": "Copyright © 2025, monkyyy",
+	"description": "A font finder, can download and properly cache google fonts or parse local paths, fail-safe",
+	"license": "wtfpl",
+	"name": "googlefonts"
+}
